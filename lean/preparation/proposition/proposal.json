@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every positive integer adjacency radius $m$, are two realizable active profiles $\\omega,\\eta\\in\\Omega_m$ equal whenever they have the same number of legal insertion walks of every length? Equivalently, writing $W_m(t,\\omega)$ for the number of length-$t$ walks from $\\omega$, does\n$$\n\\bigl(\\forall t\\in\\mathbb Z_{\\ge 0},\\ W_m(t,\\omega)=W_m(t,\\eta)\\bigr)\n\\quad\\Longleftrightarrow\\quad \\omega=\\eta\n$$\nhold for every $\\omega,\\eta\\in\\Omega_m$?",
+      "id": "scope",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (m : Nat), 0 < m → ∀ xs ys : List Nat,\n    NadlerFutureCount.PaperProfile m xs → NadlerFutureCount.PaperProfile m ys →\n    ((∀ t : Nat, NadlerFutureCount.paperWalks m t xs = NadlerFutureCount.paperWalks m t ys) ↔\n      xs = ys)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-4bd62a5ae759bf50c69f6f4d4fe79917b157104a",
+  "reading": {
+    "en": {
+      "contribution": "Compare the counts at all lengths for two realizable profiles.",
+      "credit": "Nathaniel Nadler defined the profiles. Trureturing supplied a finite separation theorem.",
+      "motivation": "Grouping Nadler’s realizable transfer states by identical future walk counts gives one state per class. At each positive adjacency radius, the number of classes is two raised to the power of one more than the radius, minus the radius and minus one.",
+      "statement": "For every positive integer adjacency radius $m$, are two realizable active profiles $\\omega,\\eta\\in\\Omega_m$ equal whenever they have the same number of legal insertion walks of every length? Equivalently, writing $W_m(t,\\omega)$ for the number of length-$t$ walks from $\\omega$, does\n$$\n\\bigl(\\forall t\\in\\mathbb Z_{\\ge 0},\\ W_m(t,\\omega)=W_m(t,\\eta)\\bigr)\n\\quad\\Longleftrightarrow\\quad \\omega=\\eta\n$$\nhold for every $\\omega,\\eta\\in\\Omega_m$?",
+      "title": "Future-count equivalence of Nadler’s active profiles"
+    },
+    "zh": {
+      "contribution": "对可实现的两个轮廓比较所有长度的行走数。",
+      "credit": "Nathaniel Nadler 给出轮廓定义，Trureturing 给出有限区分定理。",
+      "motivation": "按全部后续游走计数相同归并纳德勒的可实现转移状态，每个等价类恰含一个状态。对每个正整数邻接半径，等价类数等于二的幂减去邻接半径再减一，其中指数为邻接半径加一。",
+      "statement": "对每个正整数邻接半径 $m$，若两个可实现的活跃剖面 $\\omega,\\eta\\in\\Omega_m$ 在每个步数下的合法插入游走数都相同，它们是否必定相等？等价地，记 $W_m(t,\\omega)$ 为从 $\\omega$ 出发的 $t$ 步游走数，问下列等价关系是否对所有 $\\omega,\\eta\\in\\Omega_m$ 成立。\n$$\n\\bigl(\\forall t\\in\\mathbb Z_{\\ge 0},\\ W_m(t,\\omega)=W_m(t,\\eta)\\bigr)\n\\quad\\Longleftrightarrow\\quad \\omega=\\eta\n$$",
+      "title": "纳德勒活跃剖面的后续计数等价性"
+    }
+  },
+  "repository": "lean4human/L4H-20261221-192047-BC19-NadlerProfileFutureCountEquivalence",
+  "review_scope": {
+    "boundary_cases": "The dead state has one empty walk and no positive walks. At radius one the list containing five is excluded.",
+    "correspondence": {
+      "conclusion": "Equality of counts for every walk length holds exactly when the two realizable lists coincide.",
+      "correspondence": "All positive natural adjacency radii and both lists of deficits satisfying the realizable profile predicate, at every natural walk length. Both profile predicates restrict the entire equivalence. An arbitrary list with an impossible deficit cannot disprove it.",
+      "definitions": "The range bound, increasing prefix and optional final mex encode legal profiles. The child rule cuts at the first forbidden deficit.",
+      "hypotheses": "Both profile predicates restrict the entire equivalence. An arbitrary list with an impossible deficit cannot disprove it.",
+      "reviewer": "site-review-ZUWiS34-5Q4MsnDUaBzTCP5a4sH6DpSoY_ymOWkeLVk",
+      "scope": "Nadler asks about future counts of distinct profiles. This resolves the stated comparison question without asserting minimality for every automaton.",
+      "source_statement": "For every positive integer adjacency radius $m$, are two realizable active profiles $\\omega,\\eta\\in\\Omega_m$ equal whenever they have the same number of legal insertion walks of every length? Equivalently, writing $W_m(t,\\omega)$ for the number of length-$t$ walks from $\\omega$, does\n$$\n\\bigl(\\forall t\\in\\mathbb Z_{\\ge 0},\\ W_m(t,\\omega)=W_m(t,\\eta)\\bigr)\n\\quad\\Longleftrightarrow\\quad \\omega=\\eta\n$$\nhold for every $\\omega,\\eta\\in\\Omega_m$?"
+    },
+    "dependencies": "List recursion counts insertion sites separately. The finite separation theorem cited as prior work is not assumed in the target.",
+    "domains": "All positive natural adjacency radii and both lists of deficits satisfying the realizable profile predicate, at every natural walk length.",
+    "nonvacuity": "At radius one both the empty list and the singleton zero meet the profile definition. Each has a well-defined walk count.",
+    "preparer": "site-publication-4bd62a5ae759bf50c69f6f4d4fe79917b157104a",
+    "reviewer": "site-review-ZUWiS34-5Q4MsnDUaBzTCP5a4sH6DpSoY_ymOWkeLVk",
+    "source_sha256": "cc83a2d384c912688c1e87c553abcd639a3205f27f6d437dae5125afdfeb67e2",
+    "target_digest": "8931d9f533f50bdc87db51ad43bbe32d4d60c273c851dddaca36c11f73b45552"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Nathaniel Nadler"
+    ],
+    "locator": "Section Nine, subsection One, “Minimality of the profile representation,” second paragraph, page forty-seven in print and in the PDF. Remark One on page fifteen asks whether distinct profiles can have identical future counts.",
+    "path": "README.md",
+    "prior_credit": "Nathaniel Nadler posed the profile merging question in Section Nine, subsection One, and characterized the states and their transitions in Section Three. Trureturing proved that agreement of the walk counts from length zero through the adjacency radius forces two realizable profiles to be equal. Agreement at every length supplies those counts, and equal profiles have equal counts at every length.",
+    "revision": "4bd62a5ae759bf50c69f6f4d4fe79917b157104a",
+    "sha256": "cc83a2d384c912688c1e87c553abcd639a3205f27f6d437dae5125afdfeb67e2"
+  },
+  "source_digest": "cc83a2d384c912688c1e87c553abcd639a3205f27f6d437dae5125afdfeb67e2",
+  "sources": {
+    "README.md": {
+      "sha256": "cc83a2d384c912688c1e87c553abcd639a3205f27f6d437dae5125afdfeb67e2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef NadlerFutureCount.IsMex (used : List Nat) (x : Nat) : Prop :=\n  x ∉ used ∧ ∀ a < x, a ∈ used\n\ndef NadlerFutureCount.PaperProfile (m : Nat) (xs : List Nat) : Prop :=\n  (∀ x ∈ xs, x < m) ∧\n  (xs.Pairwise (· < ·) ∨ ∃ pre p last, xs = (pre ++ [p]) ++ [last] ∧\n    (pre ++ [p]).Pairwise (· < ·) ∧ last < p ∧\n    NadlerFutureCount.IsMex (pre ++ [p]) last)\n\ndef NadlerFutureCount.paperChild (m j : Nat) (xs : List Nat) : List Nat :=\n  (if j = 0 then 0 :: xs.map (· + 1) else (xs.take j).map (· + 1) ++ [0]).takeWhile\n    (fun x => x ≠ m)\n\ndef NadlerFutureCount.paperWalks (m : Nat) : Nat → List Nat → Nat\n  | 0, _ => 1\n  | t + 1, xs =>\n    ((List.range xs.length).map\n      (fun j => paperWalks m t (NadlerFutureCount.paperChild m j xs))).sum\n\ndef wishpool_target_prop : Prop :=\n  ∀ (m : Nat), 0 < m → ∀ xs ys : List Nat,\n    NadlerFutureCount.PaperProfile m xs → NadlerFutureCount.PaperProfile m ys →\n    ((∀ t : Nat, NadlerFutureCount.paperWalks m t xs = NadlerFutureCount.paperWalks m t ys) ↔\n      xs = ys)\n",
+    "state": "preparing",
+    "target_digest": "8931d9f533f50bdc87db51ad43bbe32d4d60c273c851dddaca36c11f73b45552"
+  },
+  "target_id": "proposition"
+}
