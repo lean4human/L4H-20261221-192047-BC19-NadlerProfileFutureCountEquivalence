@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The dead state has one empty walk and no positive walks. At radius one the list containing five is excluded.",
+      "clause": "scope",
+      "conclusion": "Equality of counts for every walk length holds exactly when the two realizable lists coincide.",
+      "definitions": "The range bound, increasing prefix and optional final mex encode legal profiles. The child rule cuts at the first forbidden deficit.",
+      "dependencies": "List recursion counts insertion sites separately. The finite separation theorem cited as prior work is not assumed in the target.",
+      "hypotheses": "Both profile predicates restrict the entire equivalence. An arbitrary list with an impossible deficit cannot disprove it.",
+      "nonvacuity": "At radius one both the empty list and the singleton zero meet the profile definition. Each has a well-defined walk count.",
+      "quantifiers": "All positive natural adjacency radii and both lists of deficits satisfying the realizable profile predicate, at every natural walk length.",
+      "scope_and_credit": "Nadler asks about future counts of distinct profiles. This resolves the stated comparison question without asserting minimality for every automaton.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "24d1d1742b3a4830173776e05e0925164fe3081f5dffa69ba7363cf436cffd09",
+  "repository": "lean4human/L4H-20261221-192047-BC19-NadlerProfileFutureCountEquivalence",
+  "reviewer_operation": "site-review-ZUWiS34-5Q4MsnDUaBzTCP5a4sH6DpSoY_ymOWkeLVk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Nadler asks about future counts of distinct profiles. This resolves the stated comparison question without asserting minimality for every automaton. All positive natural adjacency radii and both lists of deficits satisfying the realizable profile predicate, at every natural walk length. Equality of counts for every walk length holds exactly when the two realizable lists coincide. The dead state has one empty walk and no positive walks. At radius one the list containing five is excluded.",
+  "source_digest": "cc83a2d384c912688c1e87c553abcd639a3205f27f6d437dae5125afdfeb67e2",
+  "target_id": "proposition"
+}
