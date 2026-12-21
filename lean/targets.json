@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-192047-BC19-NadlerProfileFutureCountEquivalence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8931d9f533f50bdc87db51ad43bbe32d4d60c273c851dddaca36c11f73b45552",
+      "source": {
+        "revision": "4bd62a5ae759bf50c69f6f4d4fe79917b157104a",
+        "path": "README.md",
+        "sha256": "cc83a2d384c912688c1e87c553abcd639a3205f27f6d437dae5125afdfeb67e2",
+        "authors": [
+          "Nathaniel Nadler"
+        ],
+        "locator": "Section Nine, subsection One, “Minimality of the profile representation,” second paragraph, page forty-seven in print and in the PDF. Remark One on page fifteen asks whether distinct profiles can have identical future counts.",
+        "prior_credit": "Nathaniel Nadler posed the profile merging question in Section Nine, subsection One, and characterized the states and their transitions in Section Three. Trureturing proved that agreement of the walk counts from length zero through the adjacency radius forces two realizable profiles to be equal. Agreement at every length supplies those counts, and equal profiles have equal counts at every length."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer adjacency radius $m$, are two realizable active profiles $\\omega,\\eta\\in\\Omega_m$ equal whenever they have the same number of legal insertion walks of every length? Equivalently, writing $W_m(t,\\omega)$ for the number of length-$t$ walks from $\\omega$, does\n$$\n\\bigl(\\forall t\\in\\mathbb Z_{\\ge 0},\\ W_m(t,\\omega)=W_m(t,\\eta)\\bigr)\n\\quad\\Longleftrightarrow\\quad \\omega=\\eta\n$$\nhold for every $\\omega,\\eta\\in\\Omega_m$?",
+          "title": "Future-count equivalence of Nadler’s active profiles",
+          "value": "Grouping Nadler’s realizable transfer states by identical future walk counts gives one state per class. At each positive adjacency radius, the number of classes is two raised to the power of one more than the radius, minus the radius and minus one."
+        },
+        "zh": {
+          "statement": "对每个正整数邻接半径 $m$，若两个可实现的活跃剖面 $\\omega,\\eta\\in\\Omega_m$ 在每个步数下的合法插入游走数都相同，它们是否必定相等？等价地，记 $W_m(t,\\omega)$ 为从 $\\omega$ 出发的 $t$ 步游走数，问下列等价关系是否对所有 $\\omega,\\eta\\in\\Omega_m$ 成立。\n$$\n\\bigl(\\forall t\\in\\mathbb Z_{\\ge 0},\\ W_m(t,\\omega)=W_m(t,\\eta)\\bigr)\n\\quad\\Longleftrightarrow\\quad \\omega=\\eta\n$$",
+          "title": "纳德勒活跃剖面的后续计数等价性",
+          "value": "按全部后续游走计数相同归并纳德勒的可实现转移状态，每个等价类恰含一个状态。对每个正整数邻接半径，等价类数等于二的幂减去邻接半径再减一，其中指数为邻接半径加一。"
+        }
+      }
+    }
+  }
 }
